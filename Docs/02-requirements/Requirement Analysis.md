@@ -1,6 +1,13 @@
-## 1. 사용자 및 액터 정의
+## 0. 산출물
 
-개인블로그라 액터 구성이 단순하긴 함.
+- [[REQ-001]]: Software Requirement Specification(SRS)
+- [[REQ-002]]: Use Case Specification
+- [[REQ-003]]: Requirements Traceability Matrix (RTM)
+- [[REQ-004]]: Product Backlog & MVP Scope
+
+
+---
+## 사용자 및 액터 정의
 
 | ID      | Actor           | 설명                          |
 | ------- | --------------- | --------------------------- |
@@ -10,7 +17,7 @@
 | ACT-004 | Search Engine   | 블로그 콘텐츠를 수집하는 검색 엔진         |
 | ACT-005 | External System | 배포, 모니터링, 백업 등과 연동하는 외부 시스템 |
 
-## 2. 서비스 기능 도출
+## 서비스 기능 도출
 
 블로그에 어떤 기능이 필요한지 정해보는 단계
 
