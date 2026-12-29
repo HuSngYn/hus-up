@@ -1,6 +1,6 @@
 # 산출물
 - [[DES-001]]: System Architecture Design
-- DES-002
+- [[DES-002]]
 - DES-003
 - DES-004
 - DES-005
@@ -11,8 +11,9 @@
 - DES-010
 
 # 로드맵
-- [ ] 시스템 아키텍처 설계: DES-001
-- [ ] 기술 스택 선정
+
+- [x] 시스템 아키텍처 설계: DES-001
+- [x] 기술 스택 선정
 - [ ] 도메인 모델 설계
 - [ ] 데이터베이스 설계
 - [ ] API 설계
@@ -24,7 +25,7 @@
 - [ ] 설계 검토 및 추적성 검증
 
 # 각 DES 산출물의 상세 범위
-## DES-001: System Architecture Design
+## [[DES-001]]: System Architecture Design
 
 > 시스템 전체가 어떤 구조로 구성되는가?
 
@@ -41,7 +42,7 @@
 |Architecture Validation|아키텍처 요구사항 충족 검토|
 시스템 전체를 조망하는 최상위 설계 문서
 
-## DES-002: Domain Model Design
+## [[DES-002]]: Domain Model Design
 
 > 서비스가 다루는 비즈니스 개념과 규칙은 어떻게 구성되는가?
 
@@ -55,7 +56,7 @@
 |Domain Lifecycle|상태 전이 다이어그램|
 |Business Rule Mapping|비즈니스 규칙 매핑|
 
-## DES-003: Database Design
+## [[DES-003]]: Database Design
 
 > 도메인 데이터를 어떻게 저장하고 관리할 것인가
 
