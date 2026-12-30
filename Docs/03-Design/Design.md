@@ -1,28 +1,33 @@
 # 산출물
+
 - [[DES-001]]: System Architecture Design
-- [[DES-002]]
-- [[DES-003]]
-- [[DES-004]]
-- [[DES-005]]
-- [[DES-006]]
-- [[DES-007]]
-- [[DES-008]]
-- [[DES-009]]
-- [[DES-010]]
+- [[DES-002]]: Domain Model Design
+- [[DES-003]]: Database Design
+- [[DES-004]]: API Design
+- [[DES-005]]: Backend Design
+- [[DES-006]]: Frontend & UX/UI Design
+- [[DES-007]]: Security Design
+- [[DES-008]]: Infrastructure & Network Design
+- [[DES-009]]: Deployment & Operations Design
+- [[Tech Stack]]: Technology Stack
+- ADR-001 ~ ADR-011: Architecture Decision Records
+- [Figma - UI Design](https://www.figma.com/design/QpSt80dqMNFyb1djpo4Pjm/Design)
 
 # 로드맵
 
-- [x] 시스템 아키텍처 설계: DES-001
+- [x] 시스템 아키텍처 설계
 - [x] 기술 스택 선정
-- [ ] 도메인 모델 설계
-- [ ] 데이터베이스 설계
-- [ ] API 설계
-- [ ] 백엔드 상세 설계
-- [ ] UI/UX 및 FE 설계
-- [ ] 보안 설계
-- [ ] 인프라 및 네트워크 설계
-- [ ] 배포 및 운영 설계
-- [ ] 설계 검토 및 추적성 검증
+- [x] 도메인 모델 설계
+- [x] 데이터베이스 설계
+- [x] API 설계
+- [x] 백엔드 상세 설계
+- [x] UI/UX 및 FE 설계
+- [x] 보안 설계
+- [x] 인프라 및 네트워크 설계
+- [x] 배포 및 운영 설계
+- [x] 설계 검토 및 추적성 검증
+- [x] 설계 보완 사항 반영 확인
+- [x] Design Baseline 확정
 
 # 각 DES 산출물의 상세 범위
 ## [[DES-001]]: System Architecture Design
@@ -73,7 +78,7 @@
 |Data Lifecycle|삭제 및 보존 정책|
 DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도메인 객체와 데이터베이스 테이블이 반드시 일대일 대응할 필요은 없음.
 
-## DES-004: API Design
+## [[DES-004]]: API Design
 
 > 클라이언트와 서버가 어떠한 인터페이스로 통신하는가
 
@@ -87,7 +92,7 @@ DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도�
 |Authentication & Authorization|API 접근 권한|
 |Versioning|API 버전 관리 정책|
 |API Specification|OpenAPI 명세|
-## DES-005: Backend Design
+## [[DES-005]]: Backend Design
 
 > 백엔드 어플리케이션을 코드 수준에서 어떻게 구성하는가
 
@@ -102,7 +107,7 @@ DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도�
 |Exception Handling|예외 처리 구조|
 |Configuration|애플리케이션 설정 관리|
 |Testing Strategy|백엔드 테스트 구조|
-## DES-006: Frontend & UX/UI Design
+## [[DES-006]]: Frontend & UX/UI Design
 
 > 사용자가 어떤 화면을 이용하며, 프론트엔드는 어떻게 구성되는가
 
@@ -137,7 +142,7 @@ DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도�
 |Secrets Management|비밀정보 관리|
 |Security Logging|보안 이벤트 기록|
 |Security Validation|보안 검증 기준|
-## DES-008: Infrastructure & Network Design
+## [[DES-008]]: Infrastructure & Network Design
 
 > 시스템을 어떤 인프라에서 실행할 것인가
 
@@ -156,7 +161,7 @@ DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도�
 |Infrastructure Evolution|하이브리드 클라우드 전환 방향|
 어쩌면 이번 프로젝트 목적 상 가장 중요한 산출물
 
-## DES-009: Deployment & Operations Design
+## [[DES-009]]: Deployment & Operations Design
 
 > 구축된 시스템을 어떻게 배포하고 안정적으로 운영할 것인가
 
@@ -175,19 +180,3 @@ DES-002가 비즈니스 관점이라면 DES-003은 데이터 저장 관점. 도�
 |IaC Strategy|인프라 코드 관리 전략|
 008이 어떤 환경을 구성할 것인가 라면, 009는 그 환경을 어떻게 운영할 것인가.
 이후 DEP, OPS 문서와도 구분해야 함. 해당 문서들은 실제 구현된 배포 절차 및 운영 매뉴얼에 해당함.
-
-## DES-010: Architecture & Design Review
-
-> 설계 결과가 기존 요구사항을 충족하는가?
-
-|주요 작성 항목|산출물|
-|---|---|
-|Design Completeness|설계 완전성 검토|
-|Requirements Coverage|요구사항 반영 여부|
-|Architecture Consistency|설계 문서 간 일관성 검토|
-|Quality Attribute Evaluation|비기능적 요구사항 충족 가능성|
-|Risk Assessment|설계 단계 위험 검토|
-|Open Issues|미해결 사항|
-|Design Baseline|설계 베이스라인 확정|
-|Approval|검토 및 승인 기록|
-실제 성능이나 가용성 등 실제 측정이 필요한 항목은 설계 검토만으로 확정하지 않고, 이후 테스트 단계에서 검증하도록 연결
