@@ -1,7 +1,10 @@
 ---
 name: Task
+about: Hu's Up Task
 title: ''
 labels: ''
+assignees: ''
+
 ---
 
 ## Description
@@ -18,4 +21,4 @@ labels: ''
 
 ## Acceptance Criteria
 
-- [ ] 
+- [ ]
